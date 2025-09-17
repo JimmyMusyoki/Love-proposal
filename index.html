@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Proposal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Will you be mine? ❤️</h1>
+    <p class="subtitle">This is a special question just for you...</p>
+
+    <!-- Pre-click sweet message -->
+    <p class="pre-message">
+      Before you decide, I want you to know this:  
+      You are my favorite reason to smile, my calm in every storm,  
+      and the dream I never want to wake up from.  
+      So tell me, my love… will you say <strong>YES</strong> to forever with me? 💕
+    </p>
+
+    <div class="buttons" id="buttons">
+      <button id="yesBtn">YES</button>
+      <button id="noBtn">NO</button>
+    </div>
+  </div>
+
+  <!-- Floating hearts -->
+  <div class="hearts" id="hearts"></div>
+
+  <!-- Romantic overlay after YES -->
+  <div class="overlay hidden" id="overlay">
+    <div class="modal">
+      <h2>💖 You Said YES 💖</h2>
+      <p class="small">
+        My love, the moment you said <strong>YES</strong>, my heart lit up brighter than ever.  
+        I promise to hold you, cherish you, and love you endlessly.  
+        Let this song play as my heart sings for you... forever and always. 💕
+      </p>
+      <button class="closeBtn" id="closeOverlay">Close</button>
+    </div>
+  </div>
+
+  <!-- Hidden audio -->
+  <!-- Audio -->
+<audio id="audioPlayer" src="colo.mp3" preload="auto" loop></audio>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>Developed by Jimmy</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
